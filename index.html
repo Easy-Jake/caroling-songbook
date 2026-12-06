@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#173d2e">
+<title>A Caroling Songbook &middot; Apex Transitional Housing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='20' r='5' fill='%238e1b2c'/%3E%3Ccircle cx='20' cy='20' r='5' fill='%238e1b2c'/%3E%3Cpath d='M16 14 L6 4 L16 8 L26 4 Z' fill='%231f4d3a'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- Slim bar that appears once you scroll into the songs -->
+<nav class="stickybar" id="stickybar" aria-label="Song navigation" hidden>
+  <a href="#contents" class="back">&#8593; Back to songs</a>
+  <span class="nowplaying" id="nowplaying" hidden>
+    <span class="np-title" id="np-title"></span>
+    <button type="button" class="np-toggle" id="np-toggle">Pause</button>
+  </span>
+</nav>
+
+<header class="night">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="snow snow-2" aria-hidden="true"></div>
+
+  <!-- Lantern -->
+  <svg class="lantern" viewBox="0 0 60 110" aria-hidden="true">
+    <g fill="none" stroke="#d9b65e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 2 v8"/>
+      <circle cx="30" cy="14" r="4"/>
+      <path d="M14 30 L30 20 L46 30 Z" fill="#173d2e"/>
+      <path d="M14 30 h32"/>
+      <rect x="17" y="30" width="26" height="44" fill="#f6d88a" fill-opacity=".22"/>
+      <path d="M30 30 v44 M17 52 h26"/>
+      <path d="M12 74 h36 l-4 8 h-28 z" fill="#173d2e"/>
+      <path d="M22 82 v6 h16 v-6"/>
+    </g>
+    <ellipse cx="30" cy="54" rx="5" ry="9" fill="#ffd27a" opacity=".95"/>
+    <ellipse cx="30" cy="56" rx="2.2" ry="4.5" fill="#fff4d6"/>
+  </svg>
+
+  <p class="presents">Apex Transitional Housing<br>presents</p>
+  <h1>A Caroling<br><span>Songbook</span></h1>
+  <p class="when">Sunday, the Thirteenth of December<br>at Six o&rsquo;Clock in the Evening</p>
+
+  <div class="rooftops" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section id="contents" class="contents" aria-labelledby="contents-h">
+    <div class="rule"><span>&#10086;</span></div>
+    <h2 id="contents-h">The Carols</h2>
+    <ol id="toc" class="toc"></ol>
+    <p class="howto">Tap a title to jump to its words. Tap <em>Play</em> to hear the recording.</p>
+  </section>
+
+  <div id="songs"></div>
+</main>
+
+<footer>
+  <!-- Top hat -->
+  <svg class="tophat" viewBox="0 0 80 50" aria-hidden="true">
+    <g fill="#2b2118"><rect x="22" y="4" width="36" height="32" rx="2"/><path d="M6 38 Q40 30 74 38 Q74 46 40 46 Q6 46 6 38 Z"/></g>
+    <rect x="22" y="28" width="36" height="6" fill="#8e1b2c"/>
+    <path d="M58 30 q8 -4 6 -12 q-6 2 -6 8" fill="#1f4d3a"/><circle cx="60" cy="30" r="2.5" fill="#8e1b2c"/>
+  </svg>
+  <p>Benefiting Apex Transitional Housing</p>
+  <p class="small">God bless us, every one.</p>
+</footer>
+
+<script src="songs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+:root {
+  --parchment: #f5ecd7;
+  --parchment-deep: #ecdfc0;
+  --ink: #2b2118;
+  --ink-soft: #5a4a3a;
+  --holly: #1f4d3a;
+  --night: #173d2e;
+  --night-deep: #0f2a20;
+  --cranberry: #8e1b2c;
+  --gold: #b08d3c;
+  --gold-light: #d9b65e;
+  --display: "IM Fell English", "Iowan Old Style", Georgia, serif;
+  --display-sc: "IM Fell English SC", "IM Fell English", Georgia, serif;
+  --body: "EB Garamond", "Iowan Old Style", Georgia, serif;
+  --bar-h: 3rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.5;
+  background-color: var(--parchment);
+  /* faint paper mottling, no images */
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(255,255,255,.45), transparent 60%),
+    radial-gradient(ellipse at 80% 70%, rgba(176,141,60,.10), transparent 55%),
+    radial-gradient(ellipse at 10% 90%, rgba(142,27,44,.05), transparent 50%);
+  background-attachment: fixed;
+}
+
+a { color: var(--holly); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--cranberry); outline-offset: 3px; }
+
+/* ---------- Header: a night street with lantern and snow ---------- */
+.night {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  color: #f3e7c8;
+  background:
+    radial-gradient(ellipse at 50% 32%, rgba(255,210,122,.20), transparent 45%),
+    linear-gradient(#0c241b, var(--night) 70%);
+  padding: 2.25rem 1.25rem 4.5rem;
+  border-bottom: 3px double var(--gold);
+}
+.lantern { width: 54px; height: auto; display: block; margin: 0 auto .75rem; filter: drop-shadow(0 0 14px rgba(255,210,122,.45)); }
+.presents {
+  font-family: var(--display-sc);
+  letter-spacing: .08em;
+  font-size: .95rem;
+  margin: 0 0 .4rem;
+  color: var(--gold-light);
+}
+.night h1 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 12vw, 4.25rem);
+  line-height: 1;
+  margin: 0 0 .9rem;
+  color: #fbf3df;
+  text-shadow: 0 1px 0 rgba(0,0,0,.4);
+}
+.night h1 span { font-style: italic; color: #f6dca0; }
+.when {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.1rem;
+  margin: 0 auto;
+  max-width: 22rem;
+  padding-top: .75rem;
+  border-top: 1px solid rgba(217,182,94,.55);
+}
+.rooftops {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 48px;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 60'><path fill='%230f2a20' d='M0 60 V38 h30 l18-16 18 16 h8 V20 h8 v18 h20 l22-20 22 20 h16 V30 l20-14 20 14 v8 h26 l16-12 16 12 h12 V22 h8 v16 h24 l20-18 20 18 h56 V60 Z'/><g fill='%23f3c969'><rect x='42' y='42' width='6' height='7'/><rect x='118' y='40' width='7' height='8'/><rect x='200' y='36' width='6' height='7'/><rect x='262' y='42' width='6' height='7'/><rect x='342' y='42' width='7' height='8'/></g></svg>") repeat-x center bottom / 320px 48px;
+}
+
+/* Snow: two layers of tiny dots drifting down. Subtle and cheap. */
+.snow {
+  position: absolute; inset: -100% 0 0 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.6px 1.6px at 10% 20%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 30% 60%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 55% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 75% 75%, #fff 50%, transparent 51%),
+    radial-gradient(1.8px 1.8px at 90% 40%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 45% 90%, #fff 50%, transparent 51%);
+  background-size: 220px 220px;
+  opacity: .55;
+  animation: snowfall 22s linear infinite;
+}
+.snow-2 { background-size: 140px 160px; opacity: .3; animation-duration: 34s; }
+@keyframes snowfall { to { transform: translateY(50%); } }
+@media (prefers-reduced-motion: reduce) { .snow { animation: none; } }
+
+/* ---------- Ornamental rule ---------- */
+.rule {
+  display: flex; align-items: center; gap: .75rem;
+  color: var(--gold);
+  margin: 0 auto 1rem; max-width: 18rem;
+}
+.rule::before, .rule::after {
+  content: ""; flex: 1; height: 3px;
+  border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold);
+}
+.rule span { font-size: 1.3rem; line-height: 1; color: var(--cranberry); }
+
+/* ---------- Contents ---------- */
+main { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem; }
+.contents { padding: 2.25rem 0 1rem; text-align: center; scroll-margin-top: 0; }
+.contents h2 {
+  font-family: var(--display-sc);
+  font-weight: 400;
+  color: var(--holly);
+  font-size: 1.75rem;
+  letter-spacing: .04em;
+  margin: 0 0 1rem;
+}
+.toc { list-style: none; margin: 0 auto; padding: 0; max-width: 26rem; text-align: left; }
+.toc li { border-bottom: 1px dotted rgba(176,141,60,.7); }
+.toc a {
+  display: flex; align-items: baseline; gap: .5rem;
+  padding: .8rem .25rem;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 1.45rem;
+}
+.toc a:active { background: rgba(176,141,60,.14); }
+.toc .num { font-family: var(--display-sc); color: var(--cranberry); font-size: 1rem; min-width: 2.1rem; }
+.toc .arrow { margin-left: auto; color: var(--gold); font-size: 1rem; }
+.howto { font-style: italic; color: var(--ink-soft); font-size: 1rem; margin: 1.1rem 0 0; }
+
+/* ---------- Song cards ---------- */
+.song {
+  scroll-margin-top: calc(var(--bar-h) + .5rem);
+  margin: 2rem 0 0;
+  padding: 1.75rem 1.25rem 1.75rem;
+  background: rgba(255,251,240,.55);
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--gold);
+  outline-offset: -6px;
+  position: relative;
+}
+.divider { display: block; width: 76px; height: auto; margin: 2rem auto 0; }
+.song header { text-align: center; }
+.song .num { font-family: var(--display-sc); color: var(--cranberry); letter-spacing: .1em; font-size: .95rem; margin: 0; }
+.song h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  color: var(--holly);
+  font-size: clamp(2rem, 9vw, 2.6rem);
+  line-height: 1.1;
+  margin: .15rem 0 .4rem;
+}
+.song .credit { font-style: italic; color: var(--ink-soft); font-size: 1rem; margin: 0 auto; max-width: 28rem; }
+
+/* Engraved rectangular button */
+.play {
+  display: inline-flex; align-items: center; gap: .6rem;
+  margin: 1.1rem auto 0;
+  padding: .7rem 1.4rem .65rem;
+  font: inherit;
+  font-family: var(--display-sc);
+  font-size: 1.1rem;
+  letter-spacing: .06em;
+  color: #fbf3df;
+  background: var(--cranberry);
+  border: 1px solid #5e0f1c;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 3px var(--cranberry), inset 0 0 0 4px rgba(246,220,160,.7), 0 2px 0 #5e0f1c;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.play:active { transform: translateY(1px); box-shadow: inset 0 0 0 3px var(--cranberry), inset 0 0 0 4px rgba(246,220,160,.7), 0 1px 0 #5e0f1c; }
+.play svg { width: .9em; height: .9em; fill: currentColor; }
+.play.is-playing { background: var(--holly); border-color: #0f2a20; box-shadow: inset 0 0 0 3px var(--holly), inset 0 0 0 4px rgba(246,220,160,.7), 0 2px 0 #0f2a20; }
+.recording { font-size: .95rem; color: var(--ink-soft); margin: .55rem 0 0; }
+
+/* Picture frame around the (small, visible) YouTube player */
+.frame {
+  display: none;
+  width: 264px; max-width: 100%;
+  margin: 1.25rem auto 0;
+  padding: 12px;
+  background: linear-gradient(135deg, #c9a24e, #8a6a25 45%, #d9b65e 60%, #7a5c1f);
+  border-radius: 2px;
+  box-shadow: 0 6px 16px rgba(43,33,24,.25), inset 0 0 0 1px rgba(255,240,200,.6);
+}
+.frame.open { display: block; }
+.frame .mat { background: #120d08; padding: 4px; box-shadow: inset 0 0 0 1px rgba(255,240,200,.35); }
+.frame .player, .frame iframe { display: block; width: 232px; max-width: 100%; height: 200px; border: 0; }
+.frame .caption {
+  margin: 8px 0 0; text-align: center;
+  font-family: var(--display-sc); font-size: .85rem; letter-spacing: .08em;
+  color: #2b1d08;
+}
+.frame .hint { margin: 6px 0 0; text-align: center; font-size: .85rem; font-style: italic; color: #2b1d08; }
+.fallback { margin: 1rem 0 0; text-align: center; }
+.fallback a { font-family: var(--display); font-size: 1.15rem; color: var(--cranberry); }
+
+/* Lyrics: big and easy to read under a streetlight */
+.lyrics { margin: 1.6rem 0 0; }
+.stanza { margin: 0 0 1.4rem; font-size: 1.3rem; line-height: 1.55; }
+.stanza .line { display: block; padding-left: 1.1em; text-indent: -1.1em; }
+.stanza .line.refrain { padding-left: 2.2em; color: var(--holly); font-style: italic; }
+.stanza.chorus { border-left: 3px double var(--cranberry); padding-left: .9rem; font-style: italic; }
+.stanza.chorus .line { color: #5e1420; }
+.stanza .label { display: block; font-family: var(--display-sc); font-style: normal; color: var(--cranberry); font-size: .95rem; letter-spacing: .1em; margin-bottom: .2rem; }
+.stanza .vnum { display: block; font-family: var(--display-sc); color: var(--gold); font-size: .9rem; letter-spacing: .1em; margin-bottom: .1rem; }
+.nolyrics { text-align: center; font-style: italic; color: var(--ink-soft); margin: 1.4rem 0 0; font-size: 1.1rem; }
+.totop { display: block; text-align: center; margin-top: .5rem; font-size: 1rem; }
+
+/* ---------- Sticky bar ---------- */
+.stickybar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+  height: var(--bar-h);
+  padding: 0 max(1rem, calc((100% - 40rem) / 2 + 1.25rem));
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+  background: rgba(245,236,215,.96);
+  border-bottom: 3px double var(--gold);
+  box-shadow: 0 2px 8px rgba(43,33,24,.12);
+  font-family: var(--display);
+}
+.stickybar[hidden] { display: none; }
+.stickybar .back { font-size: 1.1rem; color: var(--holly); text-decoration: none; white-space: nowrap; padding: .5rem 0; }
+.nowplaying { display: flex; align-items: center; gap: .6rem; min-width: 0; }
+.nowplaying[hidden] { display: none; }
+.np-title { font-style: italic; color: var(--ink-soft); font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.np-toggle {
+  font: inherit; font-family: var(--display-sc); font-size: .95rem; letter-spacing: .05em;
+  color: var(--cranberry); background: none; border: 1px solid var(--cranberry); border-radius: 2px;
+  padding: .25rem .6rem; cursor: pointer; white-space: nowrap;
+}
+
+/* ---------- Footer ---------- */
+footer { text-align: center; padding: 3rem 1.25rem 3.5rem; color: var(--ink-soft); }
+footer .tophat { width: 64px; height: auto; display: block; margin: 0 auto .5rem; }
+footer p { margin: .2rem 0; font-family: var(--display); font-size: 1.1rem; }
+footer .small { font-style: italic; font-size: .95rem; color: var(--gold); }
+
+@media (min-width: 700px) {
+  .night { padding-top: 3rem; padding-bottom: 5rem; }
+  .song { padding: 2.25rem 2.5rem; }
+  .stanza { font-size: 1.4rem; }
+}
