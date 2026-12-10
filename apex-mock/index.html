@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apex Transitional Housing — A bed is waiting</title>
+<meta name="description" content="Apex Transitional Housing provides transitional housing, meals and employment support to people and families in the Phoenix area. Give on Giving Tuesday.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F1F2E;--sage:#5E7F94;--beige:#F1E6DA;--peach:#F2A27C;--ink:#0F1F2E;--bg:#0F1F2E;--fg:#F1E6DA;--p:0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.65 Montserrat,system-ui,sans-serif;transition:color .5s ease}
+.cin{font-family:Cinzel,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+section{position:relative;padding:14vh 7vw;min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+.wrap{max-width:1000px;margin:0 auto;width:100%}
+/* hero */
+#hero{min-height:100vh;align-items:center;text-align:center;overflow:hidden}
+#hero h1{font-size:clamp(30px,6.2vw,76px);line-height:1.15;max-width:14em}
+#hero .sub{margin-top:2.2rem;opacity:.75;font-weight:300;max-width:34em}
+.ridge{position:absolute;left:0;right:0;bottom:16vh;width:100%;height:120px;pointer-events:none}
+.ridge path{fill:none;stroke:var(--peach);stroke-width:1.5;stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s .6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.glow{position:absolute;left:50%;bottom:10vh;width:60vmax;height:30vmax;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(242,162,124,.28),transparent);opacity:0;animation:fade 4s 1.2s forwards}
+@keyframes fade{to{opacity:1}}
+.title-card{position:absolute;bottom:5vh;left:0;right:0;font-size:12px;letter-spacing:.22em;opacity:.6}
+.fade-in{opacity:0;animation:fade 1.6s .3s forwards}
+.fade-in.d2{animation-delay:1.4s}.fade-in.d3{animation-delay:2.4s}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+h2{font-size:clamp(24px,4vw,46px);line-height:1.2;margin-bottom:2rem}
+.big{font-weight:300;font-size:clamp(46px,9vw,120px);line-height:1;letter-spacing:-.02em;font-feature-settings:"tnum"}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:3rem;margin-top:3rem}
+.stats p{opacity:.8;font-size:15px;margin-top:.8rem}
+.src{font-size:12px;opacity:.55;margin-top:2.5rem}
+.rule{height:1px;background:currentColor;opacity:.25;margin:3rem 0}
+.hl{color:var(--peach)}
+/* what we do */
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 4rem}
+.list div{padding:1.1rem 0;border-top:1px solid rgba(15,31,46,.2)}
+.list b{display:block;font:600 12px Montserrat;letter-spacing:.18em;text-transform:uppercase;opacity:.55;margin-bottom:.2rem}
+/* give */
+#give{background:var(--navy);color:var(--beige)}
+.tuesday{font-size:clamp(44px,11vw,150px);line-height:.95;letter-spacing:.1em;color:var(--beige)}
+.tuesday span{color:var(--peach)}
+.levels{margin-top:3rem;max-width:720px}
+.levels a{display:grid;grid-template-columns:110px 1fr 30px;align-items:baseline;gap:1rem;padding:1.15rem 0;border-top:1px solid rgba(241,230,218,.22);color:inherit;text-decoration:none;transition:padding .3s,color .3s}
+.levels a:last-child{border-bottom:1px solid rgba(241,230,218,.22)}
+.levels a:hover{padding-left:1rem;color:var(--peach)}
+.levels strong{font:400 28px Cinzel,serif;letter-spacing:.04em}
+.levels i{opacity:0;transition:opacity .3s}.levels a:hover i{opacity:1}
+.cta{display:inline-block;margin-top:3rem;background:var(--peach);color:var(--navy);padding:1.1rem 2.4rem;text-decoration:none;font:600 13px Montserrat;letter-spacing:.2em;text-transform:uppercase;transition:transform .3s,box-shadow .3s}
+.cta:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(242,162,124,.35)}
+.note{font-size:13px;opacity:.6;margin-top:1.2rem}
+/* refer */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2.5rem;margin-top:2rem}
+.steps div::before{counter-increment:s;content:"0" counter(s);display:block;font:300 54px Cinzel,serif;color:var(--sage);margin-bottom:.4rem}
+footer{padding:8vh 7vw 6vh;background:var(--navy);color:var(--beige);text-align:center;font-size:13px}
+footer .cin{font-size:15px;margin:1rem 0}
+footer p{opacity:.6}
+.mark{width:110px;height:auto;margin:0 auto 2rem;display:block}
+.tab{position:fixed;right:0;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:100% 100%;background:var(--sage);color:#fff;font:600 11px Montserrat;letter-spacing:.2em;text-transform:uppercase;padding:.7rem 1.2rem;text-decoration:none;z-index:9;opacity:0;transition:opacity .5s}
+.tab.on{opacity:1}
+@media(max-width:700px){.tab{display:none}.levels a{grid-template-columns:90px 1fr 0}}
+@media(prefers-reduced-motion:reduce){.ridge path{animation:none;stroke-dashoffset:0}.rv,.fade-in,.glow{opacity:1;transform:none;animation:none}html{scroll-behavior:auto}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:3rem 5rem;margin-top:2rem}.two b{display:block;font:600 12px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:var(--peach);margin-bottom:.6rem}.lead{max-width:36em;font-size:20px;font-weight:300}ul.plain{list-style:none;padding:0;margin-top:1.5rem}ul.plain li{padding:.8rem 0;border-top:1px solid rgba(15,31,46,.2)}
+
+/* story paintings */
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 60%;transform:scale(1.12);animation:kb 16s ease-out forwards}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,46,.8) 0%,rgba(15,31,46,.6) 50%,rgba(15,31,46,.92) 100%)}
+@keyframes kb{to{transform:scale(1)}}
+#hero>*:not(.hero-bg){position:relative;z-index:1}#hero>.ridge,#hero>.title-card,#hero>.glow{position:absolute}
+.plate{margin:0 0 3.2rem;overflow:hidden;aspect-ratio:16/8;-webkit-mask-image:radial-gradient(ellipse 72% 78% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 78% at 50% 50%,#000 62%,transparent 100%)}
+.plate img{display:block;width:100%;height:122%;object-fit:cover;transform:translateY(var(--py,-9%)) scale(1.04);transition:filter 1.4s ease;filter:saturate(.6) brightness(1.06)}
+.plate.in img{filter:none}
+.plate figcaption{display:none}
+@media(max-width:700px){.plate{aspect-ratio:4/3;margin-left:-7vw;margin-right:-7vw}}
+@media(prefers-reduced-motion:reduce){.hero-bg img{animation:none;transform:none}.plate img{transform:none;height:100%}}
+</style></head>
+<body>
+<a class="tab" id="tab" href="#give">Give today</a>
+
+<section id="hero" data-tone="dusk">
+  <div class="hero-bg"><img src="story-1-car-dusk.jpg" alt=""></div>
+  <div class="glow"></div>
+  <img class="mark fade-in" src="apex-mark.png" alt="Apex Transitional Housing">
+  <h1 class="cin fade-in d2">A bed is waiting.</h1>
+  <p class="sub fade-in d3">Apex Transitional Housing gives people and families in the Phoenix area a safe place to start over.</p>
+  <svg class="ridge" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 110 C220 108 380 96 560 80 S 700 20 720 8 S 900 70 1100 90 S 1340 106 1440 108"/></svg>
+  <div class="title-card cin">Apex Transitional Housing · 501(c)(3)</div>
+</section>
+
+<section id="gap" data-tone="dusk">
+  <div class="wrap">
+    <p class="cin rv hl" style="font-size:13px;margin-bottom:1.5rem">The gap</p>
+    <h2 class="cin rv">Families have nowhere to go today.</h2>
+    <div class="stats">
+      <div class="rv"><div class="big" data-count="173">0</div><p>families on the waitlist at UMOM, the state's largest family shelter provider</p></div>
+      <div class="rv"><div class="big">6–8<small style="font-size:.3em"> wks</small></div><p>wait for a family to get into shelter</p></div>
+      <div class="rv"><div class="big" data-count="60">0</div><p>families in hotel rooms paid for by donations through AZ Hugs</p></div>
+    </div>
+    <p class="rv" style="margin-top:2.5rem;max-width:40em;font-weight:300">On day one of homelessness, after an eviction, a missed paycheck or fleeing danger, there is no immediate shelter option.</p>
+    <p class="src rv">Source: AZFamily, "Nearly 200 homeless families waiting for shelter in Phoenix area," Oct. 17, 2026.</p>
+  </div>
+</section>
+
+<section id="turn" data-tone="morning">
+  <div class="wrap">
+    <figure class="plate rv"><img src="story-2-porch-light.jpg" alt="Sketch of an apartment door with the porch light on and a family’s boxes just arrived" loading="lazy"></figure>
+    <h2 class="cin rv">The beds exist.</h2>
+    <div class="stats">
+      <div class="rv"><div class="big" data-count="173">0</div><p>families waiting for a shelter spot</p></div>
+      <div class="rv"><div class="big">60–80</div><p>beds open now at Apex in Glendale and Mesa</p></div>
+    </div>
+    <div class="rule rv"></div>
+    <p class="lead rv">What's missing is the funding and referral link to fill them.</p>
+  </div>
+</section>
+
+<section id="what" data-tone="morning">
+  <div class="wrap">
+    <figure class="plate rv"><img src="story-3-room-waiting.jpg" alt="Sketch of a freshly made bed, a clean pillow and a stack of folded blankets and towels" loading="lazy"></figure>
+    <h2 class="cin rv">More than a bed.</h2>
+    <div class="list rv">
+      <div><b>Housing</b>Transitional housing, with three meals a day</div>
+      <div><b>Recovery</b>Behavioral health and recovery support</div>
+      <div><b>Work</b>Employment support and life skills</div>
+      <div><b>Families</b>Children and family services</div>
+      <div><b>Veterans</b>Veterans housing</div>
+      <div><b>Next steps</b>Case management and referrals</div>
+    </div>
+  </div>
+</section>
+
+<section id="record" data-tone="morning">
+  <div class="wrap">
+    <figure class="plate rv"><img src="story-4-morning-table.jpg" alt="Sketch of a weekday breakfast, a work badge and bus pass by the coffee" loading="lazy"></figure>
+    <h2 class="cin rv">What Apex has already delivered.</h2>
+    <div class="stats">
+      <div class="rv"><div class="big" data-count="167">0</div><p>program members housed and served</p></div>
+      <div class="rv"><div class="big" data-count="36">0</div><p>subsidized units, from apartments to single-family homes</p></div>
+      <div class="rv"><div class="big" data-count="44">0</div><p>transitional beds with three meals a day</p></div>
+      <div class="rv"><div class="big" data-count="38">0</div><p>members secured employment in 2023</p></div>
+    </div>
+    <p class="src rv">Sources: Apex IRS Form 990 via GuideStar (2023 program year); How To Justice resource listing.</p>
+  </div>
+</section>
+
+<section id="phoenix" data-tone="dusk">
+  <div class="wrap">
+    <h2 class="cin rv">Our clients lost their homes.<br><span class="hl">We didn't stop.</span></h2>
+    <div class="two rv">
+      <div><b>September 2025</b>Apex was locked out of its Phoenix facility on East Van Buren Street. People in recovery who depended on Apex were displaced from their housing.</div>
+      <div><b>Today</b>Apex disputes how the lockout was carried out and is pursuing accountability through the proper legal channels, while rebuilding in Mesa with more room than before.</div>
+    </div>
+  </div>
+</section>
+
+<section id="next" data-tone="morning">
+  <div class="wrap">
+    <figure class="plate rv"><img src="story-5-mesa-campus.jpg" alt="Sketch of the Mesa campus entrance under its shade canopy" loading="lazy"></figure>
+    <p class="cin rv" style="font-size:13px;margin-bottom:1.5rem;color:var(--sage)">What's next</p>
+    <h2 class="cin rv">A larger home, built for families.</h2>
+    <div class="stats">
+      <div class="rv"><div class="big">21,500+</div><p>square feet on 1.78 acres in Mesa</p></div>
+      <div class="rv"><ul class="plain"><li>Room for larger families</li><li>Support for single mothers and single fathers</li><li>Safe shelter, nutritious meals and counseling on site</li><li>Access to healthcare and community resources</li></ul></div>
+    </div>
+    <div class="rule rv"></div>
+    <p class="lead rv">The community already shows up for Apex: pallets of gifts from the Black Santa holiday drive, school supplies handed straight to kids, and 100 Thanksgiving turkeys last week. Funding multiplies what volunteers and donors are already giving.</p>
+  </div>
+</section>
+
+<section id="give" data-tone="dusk">
+  <div class="wrap">
+    <p class="cin rv hl" style="font-size:13px;margin-bottom:1.5rem">Tuesday, December 1</p>
+    <div class="tuesday cin rv">Giving<br><span>Tuesday</span></div>
+    <p class="rv" style="margin-top:2rem;font-size:22px;font-weight:300;font-style:italic;font-family:Cinzel,serif;text-transform:none;letter-spacing:.02em">Help us fill the beds this winter.</p>
+    <div class="levels rv">
+      <a href="https://donorbox.org/apex-transitional-housing"><strong>$250</strong><span>Sponsor an individual for one week</span><i>→</i></a>
+      <a href="https://donorbox.org/apex-transitional-housing"><strong>$500</strong><span>Sponsor an individual for two weeks</span><i>→</i></a>
+      <a href="https://donorbox.org/apex-transitional-housing"><strong>$1,000</strong><span>Sponsor an individual for a month</span><i>→</i></a>
+      <a href="https://donorbox.org/apex-transitional-housing"><strong>$2,500</strong><span>Sponsor a family of five for two weeks</span><i>→</i></a>
+      <a href="https://donorbox.org/apex-transitional-housing"><strong>$5,000</strong><span>Sponsor a family of five for a month</span><i>→</i></a>
+    </div>
+    <a class="cta rv" href="https://donorbox.org/apex-transitional-housing">Give any amount</a>
+    <p class="note rv">Safe housing · meals · clothing · transportation · employment support.</p>
+  </div>
+</section>
+
+<section id="refer" data-tone="morning">
+  <div class="wrap">
+    <h2 class="cin rv">Know a family who needs a bed?</h2>
+    <div class="steps rv">
+      <div><b>Reach out</b><br>A case manager, hospital or city team contacts Apex.</div>
+      <div><b>We talk it through</b><br>We confirm what the family needs and what we have open.</div>
+      <div><b>A place to start</b><br>If it is a fit, we help plan the move in.</div>
+    </div>
+    <p class="note rv" style="color:var(--ink)">Please do not send names, health details or case information by form or email.</p>
+    <a class="cta rv" style="background:var(--navy);color:var(--beige)" href="mailto:Dearl@apextransitional.org">Refer someone</a>
+  </div>
+</section>
+
+<footer>
+  <img class="mark" src="apex-mark.png" alt="">
+  <div class="cin">Apex Transitional Housing</div>
+  <p>Together, a better Phoenix.</p><p>A 501(c)(3) nonprofit · More than a shelter: a path forward</p>
+  <p style="margin-top:.8rem">Dearl@apextransitional.org</p>
+</footer>
+
+<script>
+// first light: page moves dusk -> morning as the visitor scrolls
+const tones={dusk:{bg:[15,31,46],fg:[241,230,218]},morning:{bg:[241,230,218],fg:[15,31,46]}};
+const secs=[...document.querySelectorAll('section[data-tone]')];
+const mix=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t));
+function tint(){
+  const mid=innerHeight*.55;let cur=0,t=0;
+  secs.forEach((s,i)=>{const r=s.getBoundingClientRect();if(r.top<=mid)cur=i});
+  const s=secs[cur],r=s.getBoundingClientRect(),nx=secs[cur+1];
+  let a=tones[s.dataset.tone],b=a;
+  if(nx){b=tones[nx.dataset.tone];const nr=nx.getBoundingClientRect();t=Math.min(1,Math.max(0,(mid-nr.top+innerHeight*.35)/(innerHeight*.35)))}
+  // pass through a warm desert-sunset tone instead of straight grey
+  const sky=[[241,230,218],[236,176,146],[178,96,104],[74,52,82],[15,31,46]]; // morning, peach, rose, plum, night
+  const ramp=u=>{u=Math.min(.9999,Math.max(0,u))*(sky.length-1);const i=Math.floor(u);return mix(sky[i],sky[i+1],u-i)};
+  const toNight=a.bg[0]>100;const bg=a===b?a.bg:ramp(toNight?t:1-t);
+  const fg=t<.5?a.fg:b.fg;
+  document.documentElement.style.setProperty('--bg',`rgb(${bg})`);
+  document.documentElement.style.setProperty('--fg',`rgb(${fg})`);
+  document.getElementById('tab').classList.toggle('on',scrollY>innerHeight*.8);
+}
+addEventListener('scroll',tint,{passive:true});tint();
+// reveal + count up
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  const c=e.target.querySelector?.('[data-count]')||(e.target.dataset?.count?e.target:null);
+  if(c&&!c.done){c.done=1;const n=+c.dataset.count,t0=performance.now();
+    const f=t=>{const p=Math.min(1,(t-t0)/1400);c.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+  io.unobserve(e.target)}),{threshold:.25});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('[data-count]').forEach(c=>c.textContent=c.dataset.count);
+
+// paintings drift gently as they pass
+const plates=[...document.querySelectorAll('.plate img')];
+function drift(){plates.forEach(im=>{const r=im.parentNode.getBoundingClientRect();const t=(r.top+r.height/2)/innerHeight;im.style.setProperty('--py',(-18+Math.max(0,Math.min(1,t))*18).toFixed(2)+'%')})}
+addEventListener('scroll',drift,{passive:true});addEventListener('resize',drift);drift();
+</script>
+</body></html>
