@@ -107,5 +107,88 @@ In a one-horse open sleigh!` }
     youtube: { id: "bBFHUyVAch4", artist: "Bing Crosby & Carol Richards", channel: "Bing Crosby (official)" },
     lyrics: null,
     note: "Sing along with the recording."
+  },
+  {
+    id: "let-it-snow",
+    title: "Let It Snow! Let It Snow! Let It Snow!",
+    credit: "Words by Sammy Cahn, music by Jule Styne, 1945.",
+    youtube: { id: "2TA3IKH8Y5c", artist: "Dean Martin", channel: "Dean Martin (official)" },
+    lyrics: null,
+    note: "Sing along with the recording."
+  },
+  {
+    id: "holly-jolly-christmas",
+    title: "A Holly Jolly Christmas",
+    credit: "Words and music by Johnny Marks, 1962.",
+    youtube: { id: "P_dI6fVZwd0", artist: "Burl Ives", channel: "Burl Ives (official)" },
+    lyrics: null,
+    note: "Sing along with the recording."
+  },
+  {
+    id: "beginning-to-look",
+    title: "It's Beginning to Look a Lot Like Christmas",
+    credit: "Words and music by Meredith Willson, 1951.",
+    youtube: { id: "KmddeUJJEuU", artist: "Perry Como & the Fontane Sisters", channel: "Perry Como (official)" },
+    lyrics: null,
+    note: "Sing along with the recording."
+  },
+  {
+    id: "mele-kalikimaka",
+    title: "Mele Kalikimaka",
+    credit: "Words and music by R. Alex Anderson, 1949.",
+    youtube: { id: "gLh5JzyKQqU", artist: "Bing Crosby & the Andrews Sisters", channel: "Bing Crosby (official)" },
+    lyrics: null,
+    note: "Sing along with the recording."
+  },
+  {
+    id: "feliz-navidad",
+    title: "Feliz Navidad",
+    credit: "Words and music by José Feliciano, 1970.",
+    youtube: { id: "N8NcQzMQN_U", artist: "José Feliciano", channel: "José Feliciano (official)" },
+    lyrics: null,
+    note: "Sing along with the recording."
+  },
+  {
+    id: "christmas-waltz",
+    title: "The Christmas Waltz",
+    credit: "Words by Sammy Cahn, music by Jule Styne, 1954.",
+    youtube: { id: "OfmcEok4mkE", artist: "Frank Sinatra", channel: "Frank Sinatra (official)" },
+    lyrics: null,
+    note: "Sing along with the recording."
+  },
+  {
+    id: "first-noel",
+    title: "The First Noel",
+    credit: "Traditional English carol, first printed 1823.",
+    youtube: { id: "6lojNqIa9AM", artist: "Nat King Cole", channel: "Nat King Cole (official)" },
+    lyrics: [
+      { text: `The first Noel the angel did say
+Was to certain poor shepherds in fields as they lay;
+In fields where they lay keeping their sheep,
+On a cold winter's night that was so deep.` },
+      { label: "Chorus", chorus: true, text: `Noel, Noel, Noel, Noel,
+Born is the King of Israel.` },
+      { text: `They looked up and saw a star
+Shining in the east beyond them far,
+And to the earth it gave great light,
+And so it continued both day and night.` },
+      { text: `And by the light of that same star
+Three wise men came from country far;
+To seek for a king was their intent,
+And to follow the star wherever it went.` },
+      { text: `Then let us all with one accord
+Sing praises to our heavenly Lord,
+That hath made heaven and earth of naught,
+And with his blood mankind hath bought.` }
+    ]
   }
 ];
+
+/* Singing order for the evening (Lindsay's list). Songs not named here go last. */
+(function () {
+  var ORDER = ["jingle-bells", "silver-bells", "silent-night", "let-it-snow",
+    "holly-jolly-christmas", "beginning-to-look", "mele-kalikimaka", "feliz-navidad",
+    "deck-the-halls", "christmas-waltz", "first-noel"];
+  function rank(id) { var i = ORDER.indexOf(id); return i < 0 ? 999 : i; }
+  window.SONGS.sort(function (a, b) { return rank(a.id) - rank(b.id); });
+})();
