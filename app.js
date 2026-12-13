@@ -24,7 +24,9 @@
 
   function renderLyrics(song) {
     if (!song.lyrics || !song.lyrics.length) {
-      return song.note ? '<p class="nolyrics">' + esc(song.note) + "</p>" : "";
+      var words = "https://www.google.com/search?q=" + encodeURIComponent(song.title + " lyrics");
+      return '<p class="nolyrics"><a class="words" href="' + words + '" target="_blank" rel="noopener">Open the full words</a></p>' +
+        (song.note ? '<p class="nolyrics small">' + esc(song.note) + "</p>" : "");
     }
     var verse = 0;
     var many = song.lyrics.filter(function (s) { return !s.chorus; }).length > 1;

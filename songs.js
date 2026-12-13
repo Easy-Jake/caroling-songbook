@@ -97,6 +97,38 @@ In a one-horse open sleigh, hey!
 Jingle bells, jingle bells,
 Jingle all the way!
 Oh, what fun it is to ride
+In a one-horse open sleigh!` },
+      { text: `A day or two ago
+I thought I'd take a ride,
+And soon Miss Fanny Bright
+Was seated by my side;
+The horse was lean and lank,
+Misfortune seemed his lot,
+He got into a drifted bank,
+And we, we got upsot.` },
+      { label: "Chorus", chorus: true, text: `Oh, jingle bells, jingle bells,
+Jingle all the way!
+Oh, what fun it is to ride
+In a one-horse open sleigh, hey!
+Jingle bells, jingle bells,
+Jingle all the way!
+Oh, what fun it is to ride
+In a one-horse open sleigh!` },
+      { text: `Now the ground is white,
+Go it while you're young,
+Take the girls tonight
+And sing this sleighing song;
+Just get a bob-tailed bay,
+Two-forty for his speed,
+Then hitch him to an open sleigh
+And crack! you'll take the lead.` },
+      { label: "Chorus", chorus: true, text: `Oh, jingle bells, jingle bells,
+Jingle all the way!
+Oh, what fun it is to ride
+In a one-horse open sleigh, hey!
+Jingle bells, jingle bells,
+Jingle all the way!
+Oh, what fun it is to ride
 In a one-horse open sleigh!` }
     ]
   },
@@ -106,7 +138,7 @@ In a one-horse open sleigh!` }
     credit: "Words and music by Jay Livingston and Ray Evans, 1950.",
     youtube: { id: "bBFHUyVAch4", artist: "Bing Crosby & Carol Richards", channel: "Bing Crosby (official)" },
     lyrics: null,
-    note: "Sing along with the recording."
+    note: "These words are still under copyright, so they open on another page."
   },
   {
     id: "let-it-snow",
@@ -114,7 +146,7 @@ In a one-horse open sleigh!` }
     credit: "Words by Sammy Cahn, music by Jule Styne, 1945.",
     youtube: { id: "2TA3IKH8Y5c", artist: "Dean Martin", channel: "Dean Martin (official)" },
     lyrics: null,
-    note: "Sing along with the recording."
+    note: "These words are still under copyright, so they open on another page."
   },
   {
     id: "holly-jolly-christmas",
@@ -122,7 +154,7 @@ In a one-horse open sleigh!` }
     credit: "Words and music by Johnny Marks, 1962.",
     youtube: { id: "P_dI6fVZwd0", artist: "Burl Ives", channel: "Burl Ives (official)" },
     lyrics: null,
-    note: "Sing along with the recording."
+    note: "These words are still under copyright, so they open on another page."
   },
   {
     id: "beginning-to-look",
@@ -130,7 +162,7 @@ In a one-horse open sleigh!` }
     credit: "Words and music by Meredith Willson, 1951.",
     youtube: { id: "KmddeUJJEuU", artist: "Perry Como & the Fontane Sisters", channel: "Perry Como (official)" },
     lyrics: null,
-    note: "Sing along with the recording."
+    note: "These words are still under copyright, so they open on another page."
   },
   {
     id: "mele-kalikimaka",
@@ -138,7 +170,7 @@ In a one-horse open sleigh!` }
     credit: "Words and music by R. Alex Anderson, 1949.",
     youtube: { id: "gLh5JzyKQqU", artist: "Bing Crosby & the Andrews Sisters", channel: "Bing Crosby (official)" },
     lyrics: null,
-    note: "Sing along with the recording."
+    note: "These words are still under copyright, so they open on another page."
   },
   {
     id: "feliz-navidad",
@@ -146,7 +178,7 @@ In a one-horse open sleigh!` }
     credit: "Words and music by José Feliciano, 1970.",
     youtube: { id: "N8NcQzMQN_U", artist: "José Feliciano", channel: "José Feliciano (official)" },
     lyrics: null,
-    note: "Sing along with the recording."
+    note: "These words are still under copyright, so they open on another page."
   },
   {
     id: "christmas-waltz",
@@ -154,7 +186,7 @@ In a one-horse open sleigh!` }
     credit: "Words by Sammy Cahn, music by Jule Styne, 1954.",
     youtube: { id: "OfmcEok4mkE", artist: "Frank Sinatra", channel: "Frank Sinatra (official)" },
     lyrics: null,
-    note: "Sing along with the recording."
+    note: "These words are still under copyright, so they open on another page."
   },
   {
     id: "first-noel",

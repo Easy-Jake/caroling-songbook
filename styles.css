@@ -251,3 +251,6 @@ footer .small { font-style: italic; font-size: .95rem; color: var(--gold); }
   .song { padding: 2.25rem 2.5rem; }
   .stanza { font-size: 1.4rem; }
 }
+
+.nolyrics a.words { display: inline-block; padding: .55rem 1.2rem; border: 1px solid currentColor; border-radius: 999px; color: inherit; font-style: normal; text-decoration: none; }
+.nolyrics.small { font-size: .95rem; margin-top: .6rem; }
