@@ -48,7 +48,7 @@ Jesus, Lord, at thy birth.` }
     id: "deck-the-halls",
     title: "Deck the Halls",
     credit: "Traditional Welsh melody. English words by Thomas Oliphant, 1862.",
-    youtube: { id: "kORRidv-p0Y", artist: "Nat King Cole", channel: "Nat King Cole (official)" },
+    youtube: { id: "07ahFaXBWPM", artist: "Mitch Miller & the Gang (Sing Along with Mitch)", channel: "Columbia/Legacy (official)" },
     lyrics: [
       { text: `Deck the halls with boughs of holly,
   Fa la la la la, la la la la.
@@ -80,7 +80,7 @@ Heedless of the wind and weather,
     id: "jingle-bells",
     title: "Jingle Bells",
     credit: "Words and music by James Lord Pierpont, 1857.",
-    youtube: { id: "Gn_ANKbax74", artist: "Bing Crosby & the Andrews Sisters", channel: "Bing Crosby (official)" },
+    youtube: { id: "QveXfdC5Cgk", artist: "Mitch Miller & the Gang (Sing Along with Mitch, 1961)", channel: "Columbia/Legacy (official)" },
     lyrics: [
       { text: `Dashing through the snow
 In a one-horse open sleigh,
@@ -144,7 +144,7 @@ In a one-horse open sleigh!` }
     id: "let-it-snow",
     title: "Let It Snow! Let It Snow! Let It Snow!",
     credit: "Words by Sammy Cahn, music by Jule Styne, 1945.",
-    youtube: { id: "2TA3IKH8Y5c", artist: "Dean Martin", channel: "Dean Martin (official)" },
+    youtube: { id: "sE3uRRFVsmc", artist: "Frank Sinatra", channel: "Frank Sinatra (official)" },
     lyrics: null,
     note: "These words are still under copyright, so they open on another page."
   },
